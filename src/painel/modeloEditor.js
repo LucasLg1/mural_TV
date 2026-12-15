@@ -1,6 +1,6 @@
 import { CATALOGO_POR_TIPO, TAMANHO_MINIMO } from "../shared/catalogo.js";
 
-export const LIMITE_TELAS = 12;
+export const LIMITE_TELAS = 24;
 export const LIMITE_BLOCOS = 16;
 
 let sequencia = 0;
