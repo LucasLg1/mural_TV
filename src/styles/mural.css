@@ -1118,7 +1118,7 @@ body { color: var(--ink); }
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 /* Notícia compacta: título e texto à esquerda, mídia à direita. */
@@ -1175,7 +1175,7 @@ body { color: var(--ink); }
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .event-panel.no-media { grid-template-columns: minmax(0, 1fr); }
